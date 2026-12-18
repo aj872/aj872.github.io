@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Atharv Jayprakash</title>
+<meta name="description" content="Atharv Jayprakash — computational biology researcher and engineer.">
+
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root {
+  --bg:     #fdfdfc;
+  --ink:    #14130f;
+  --muted:  #75736c;
+  --rule:   #e2e1db;
+
+  /* System serif stack — Charter on Mac/iOS, Sitka on Windows,
+     Georgia everywhere else. No web fonts, so nothing to load. */
+  --font:   Charter, "Bitstream Charter", "Sitka Text", Cambria,
+            Georgia, "Times New Roman", serif;
+
+  --measure: 44rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#14130f; --ink:#e9e7e0; --muted:#8f8d85; --rule:#2e2d28; }
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  padding: 5rem 1.5rem 6rem;
+  max-width: var(--measure);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 0.5px;
+  text-decoration-color: var(--rule);
+  transition: text-decoration-color 120ms ease;
+}
+a:hover { text-decoration-color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+header {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+.intro { flex: 1; }
+
+h1 {
+  margin: 0 0 0.625rem;
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.bio { margin: 0 0 1rem; }
+
+.links { margin: 0; font-size: 0.9375rem; color: var(--muted); }
+.links a { margin-right: 0.875rem; white-space: nowrap; }
+
+/* Square crops look best here. */
+.portrait {
+  width: 160px;
+  height: 160px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* ============================================================
+   SECTIONS
+   ============================================================ */
+section { margin-bottom: 3.5rem; }
+
+h2 {
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h3 {
+  margin: 2rem 0 1rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.item { margin-bottom: 1.75rem; }
+.item:last-child { margin-bottom: 0; }
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+
+.name { font-weight: 600; }
+
+.date {
+  flex-shrink: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.detail { margin: 0.125rem 0 0; color: var(--muted); font-size: 0.9375rem; }
+.detail em { font-style: italic; }
+.detail strong { color: var(--ink); font-weight: 600; }
+
+.meta { margin: 0.25rem 0 0; font-size: 0.875rem; color: var(--muted); }
+.meta a { margin-right: 0.75rem; }
+
+/* ============================================================
+   PHOTOS
+   ============================================================ */
+.photos { margin-bottom: 0; }
+
+figure { margin: 0 0 2rem; }
+figure:last-child { margin-bottom: 0; }
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.875rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 36rem) {
+  body { padding-top: 3rem; font-size: 1rem; }
+  header { flex-direction: column-reverse; align-items: flex-start; gap: 1.5rem; }
+  .row { flex-direction: column; gap: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="intro">
+    <h1>Atharv Jayprakash</h1>
+    <p class="bio">
+      I am a computational biologist and engineer. I studied Data Science and
+      Cell Biology &amp; Neuroscience at Rutgers, and have worked across microbial
+      evolution, public health, and climate policy. I am also interested in
+      early-stage companies at the intersection of AI and biology.
+    </p>
+    <p class="links">
+      <a href="mailto:atharv.jayprakash@rutgers.edu">Email</a>
+      <a href="https://scholar.google.com/citations?user=C6uKTbUAAAAJ&amp;hl=en">Scholar</a>
+      <a href="https://www.linkedin.com/in/atharv-jayprakash-88a9431ba/">LinkedIn</a>
+      <a href="https://github.com/aj872">GitHub</a>
+      <a href="https://x.com/atharvjay872">X</a>
+    </p>
+  </div>
+  <img class="portrait" src="atharv.jpg" alt="Atharv Jayprakash" width="900" height="900">
+</header>
+
+<!-- ============================================================
+     RESEARCH
+     ============================================================ -->
+<section>
+  <h2>Research</h2>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Amino acid cross-feeding in <em>E. coli</em> globally and idiosyncratically alters mutant fitness</span>
+      <span class="date">2026</span>
+    </div>
+    <p class="detail"><strong>A. Jayprakash</strong>, D. G. Sant, T. L. Grudny, A. Dragan, B. D. Nguyen, M. Manhart.
+      <em>bioRxiv</em>
+    </p>
+    <p class="meta">
+      <a href="https://doi.org/10.64898/2026.05.27.727350">preprint</a>
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Computational approaches to investigate the relationship between periodontitis and cardiovascular diseases for precision medicine</span>
+      <span class="date">2024</span>
+    </div>
+    <p class="detail">
+      S. Duenas, Z. McGee, I. Mhatre, <strong>A. Jayprakash</strong>, et al.
+      <em>Human Genomics</em> 18, 116
+    </p>
+    <p class="meta">
+      <a href="https://doi.org/10.1186/s40246-024-00685-7">paper</a>
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">The impact of differential exposure measurement error on the PM<sub>2.5</sub> to preterm birth association</span>
+      <span class="date">In prep.</span>
+    </div>
+    <p class="detail">
+      V. Kumar, X. Wu, <strong>A. Jayprakash</strong>, M. A. Kioumourtzoglou.
+      <em>Simulation study, Columbia University</em>
+    </p>
+  </div>
+
+  <h3>Selected talks and posters</h3>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Gravity reshapes selection in cross-feeding microbial communities</span>
+      <span class="date">2026</span>
+    </div>
+    <p class="detail">Talk and poster, NASA New Jersey Space Grant Consortium Conference</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Estimating community severance in four major US cities</span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">Poster, ISES&ndash;ISEE Joint Annual Meeting, Atlanta</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Climate change stressors reduce fitness cost of antibiotic resilience</span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">Talk, Rutgers Microbiome Program Annual Retreat</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Does climate change promote antibiotic resilience?</span>
+      <span class="date">2024</span>
+    </div>
+    <p class="detail">Talk, CABM STARS Seminar &mdash; first undergraduate speaker selected in the series</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     EXPERIENCE
+     ============================================================ -->
+<section>
+  <h2>Experience</h2>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Research Fellow, Contrary Capital</span>
+      <span class="date">2026 &ndash; present</span>
+    </div>
+    <p class="detail">
+      I research early-stage AI and life sciences companies and write about them.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Grants Program Associate, Nucleate</span>
+      <span class="date">2025 &ndash; present</span>
+    </div>
+    <p class="detail">
+      I evaluate and mentor undergraduate researchers in the life sciences and
+      manage a six-figure grant budget.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Researcher, NASA Ames Research Center</span>
+      <span class="date">2025 &ndash; 2026</span>
+    </div>
+    <p class="detail">
+      Space Biosciences Research Branch. I built spatial consumer-resource and PDE
+      models of microbial growth and metabolite exchange across gravitational regimes,
+      and ran wet-lab validation in <em>E. coli</em>. I learned how to represent dynamic biological systems with mathematics, and how to manage a multi-institution research collaboration.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Researcher, Quantitative Evolutionary Microbiology Lab</span>
+      <span class="date">2023 &ndash; 2026</span>
+    </div>
+    <p class="detail">Rutgers University. I analyzed mutant-fitness experiments in <em>E. coli</em> using
+      BarSeq and TnSeq to study how amino acid cross-feeding reshapes fitness landscapes. I learned experimental design for microbial evolution studies, and best practices for leading and managing data analysis across a multi-year project.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Fellow, Rutgers AI and Data Science Collaboratory</span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">Jin Lab. One of 15 fellows from 500+ applicants in the founding cohort. I developed
+      machine learning pipelines to improve spatiotemporal PM<sub>2.5</sub> estimates
+      attributed to wildfire smoke in the United States. I learned the importance of design choices in a machine learning pipeline, and how to manage high-throughput computing jobs.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Policy Intern, American Public Health Association</span>
+      <span class="date">2024 &ndash; 2025</span>
+    </div>
+    <p class="detail">Center for Climate Change and Health Equity. I contributed to six climate and health
+      policy briefs, one of which was presented at a congressional hearing. I learned hard lessons about shifting national priorities, and how to interface with federal government stakeholders.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Researcher, MAK Lab, Columbia University Irving Medical Center</span>
+      <span class="date">2023 &ndash; 2025</span>
+    </div>
+    <p class="detail">I built a novel index for estimating community severance in cities, tested PCPR &mdash;
+      a dimensionality reduction method out of the Columbia math department &mdash; and
+      reviewed code for papers estimating the health effects of air pollution in New York City.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Researcher, Ahmed Lab, Rutgers Institute for Health</span>
+      <span class="date">2022 &ndash; 2023</span>
+    </div>
+    <p class="detail">
+      I studied genomic links between cardiovascular and oral disease using GWAS,
+      polygenic risk scoring, and Mendelian randomization. I learned how to use university high-performance computing.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Software Engineering Intern, Commvault Systems</span>
+      <span class="date">2022</span>
+    </div>
+    <p class="detail">
+      I built Python tooling on the Datadog API to automate devlog extraction and analysis.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS — add your unlisted ones here in the same shape.
+     ============================================================ -->
+<section>
+  <h2>Projects</h2>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://aj872.github.io/beagle-network-viewer/network_viewer.html">Beagle</a></span>
+      <span class="date">2026</span>
+    </div>
+    <p class="detail">A network visualizer for microbial fitness data.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://github.com/aj872/microPLM">micro-plm</a></span>
+      <span class="date">2026</span>
+    </div>
+    <p class="detail">
+      A self-contained protein language model in the spirit of Karpathy&rsquo;s nanoGPT,
+      small enough to read end to end.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://github.com/aj872/oracle-cli">oracle-cli</a></span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">
+      A command line interface for real-time prediction market data, with arbitrage screening.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://github.com/ShreshthRajan/sisyphus">Sisyphus</a></span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">
+      Physics-integrated world models for robot reinforcement learning environments.
+      Built at the <a href="https://neo.com/">Neo</a> hackathon.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://www.sundai.club/projects/ec08876c-6122-4308-a21c-e004415b210e">Rocky</a></span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">
+      An LLM connector for Discord communities that reads member profiles and conversations
+      and introduces people whose work overlaps. Most upvoted project at MIT Sundai.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">AutoCRISPR</span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">
+      An agent pipeline that autonomously generates and validates CRISPR editing
+      protocols. First place, Soma Capital AI Hackathon.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Verdant</span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">
+      Predicts Scope 3 emissions for healthcare supply chain products. Winner,
+      Cornell Tech Health in Climate Hackathon.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://catan-clock-app.vercel.app/">catan-clock-app</a></span>
+      <span class="date">2025</span>
+    </div>
+    <p class="detail">A timer for over-the-board Catan games. Supports up to six players.</p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://cran.r-project.org/web/packages/pcpr/index.html">PCPR</a></span>
+      <span class="date">2024</span>
+    </div>
+    <p class="detail">
+      Contributor to a principal component pursuit package on CRAN for recovering
+      latent signal from noisy, high-dimensional data. 2,700+ downloads.
+    </p>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Sounds of Sustainability</span>
+      <span class="date">2021</span>
+    </div>
+    <p class="detail">
+      A web app that rewards users for building a sustainable wardrobe.
+      Best Sustainability Hack, PennApps XXII.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     AWARDS
+     ============================================================ -->
+<section>
+  <h2>Awards</h2>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Paul Robeson Centennial Scholar, Rutgers University</span>
+      <span class="date">2026</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="https://cabm.rutgers.edu/news/congratulations-atharv-jayprakash-receiving-2025-2026-academic-year-internship-nj-space-grant">NASA New Jersey Space Grant Consortium Research Award</a></span>
+      <span class="date">2025</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">SAS Excellence Award, Rutgers School of Arts and Sciences</span>
+      <span class="date">2025</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="row">
+      <span class="name">Emerging Leaders Fellow, Physicians for Social Responsibility</span>
+      <span class="date">2024 &ndash; 2025</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WRITING — uncomment when you have your first post.
+     ============================================================
+<section>
+  <h2>Writing</h2>
+  <div class="item">
+    <div class="row">
+      <span class="name"><a href="/posts/first-post.html">Title of the post</a></span>
+      <span class="date">Jul 2026</span>
+    </div>
+  </div>
+</section>
+-->
+
+<section class="photos">
+  <figure>
+    <img src="iceland-mountain.jpg" alt="A cliff face above a treeline in Iceland"
+         width="2468" height="1536" loading="lazy">
+    <figcaption>Iceland in 2026</figcaption>
+  </figure>
+
+  <figure>
+    <img src="iceland-waterfall.jpg" alt="A waterfall falling from a green clifftop in Iceland"
+         width="2730" height="1536" loading="lazy">
+  </figure>
+
+  <figure>
+    <img src="greenland1.jpeg" alt="An aerial view of a glacier and snow-covered peaks in Greenland"
+         width="2048" height="1536" loading="lazy">
+    <figcaption>Greenland, from above. See your local glacier before it is too late!</figcaption>
+  </figure>
+
+  <figure>
+    <img src="greenland2.jpeg" alt="An aerial view of glaciated mountains in Greenland"
+         width="2732" height="1536" loading="lazy">
+  </figure>
+</section>
+
+<footer>
+  Last updated July 2026.
+</footer>
+
+</body>
+</html>

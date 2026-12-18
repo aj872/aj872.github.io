@@ -3,567 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
+<meta name="description" content="Atharv Jayprakash — loosely held strong beliefs about biology, intelligence, and technological progress.">
 <title>Atharv Jayprakash</title>
-<meta name="description" content="Atharv Jayprakash — computational biology researcher and engineer.">
-
-<style>
-/* ============================================================
-   TOKENS
-   ============================================================ */
-:root {
-  --bg:     #fdfdfc;
-  --ink:    #14130f;
-  --muted:  #75736c;
-  --rule:   #e2e1db;
-
-  /* System serif stack — Charter on Mac/iOS, Sitka on Windows,
-     Georgia everywhere else. No web fonts, so nothing to load. */
-  --font:   Charter, "Bitstream Charter", "Sitka Text", Cambria,
-            Georgia, "Times New Roman", serif;
-
-  --measure: 44rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root { --bg:#14130f; --ink:#e9e7e0; --muted:#8f8d85; --rule:#2e2d28; }
-}
-
-/* ============================================================
-   BASE
-   ============================================================ */
-*, *::before, *::after { box-sizing: border-box; }
-
-body {
-  margin: 0 auto;
-  padding: 5rem 1.5rem 6rem;
-  max-width: var(--measure);
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font);
-  font-size: 1.0625rem;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
-
-a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-  text-decoration-thickness: 0.5px;
-  text-decoration-color: var(--rule);
-  transition: text-decoration-color 120ms ease;
-}
-a:hover { text-decoration-color: var(--ink); }
-a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-
-/* ============================================================
-   HEADER
-   ============================================================ */
-header {
-  display: flex;
-  align-items: flex-start;
-  gap: 2rem;
-  margin-bottom: 4rem;
-}
-.intro { flex: 1; }
-
-h1 {
-  margin: 0 0 0.625rem;
-  font-size: 1.375rem;
-  font-weight: 600;
-  letter-spacing: -0.005em;
-}
-
-.bio { margin: 0 0 1rem; }
-
-.links { margin: 0; font-size: 0.9375rem; color: var(--muted); }
-.links a { margin-right: 0.875rem; white-space: nowrap; }
-
-/* Square crops look best here. */
-.portrait {
-  width: 160px;
-  height: 160px;
-  flex-shrink: 0;
-  object-fit: cover;
-  border-radius: 2px;
-}
-
-/* ============================================================
-   SECTIONS
-   ============================================================ */
-section { margin-bottom: 3.5rem; }
-
-h2 {
-  margin: 0 0 1.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--rule);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-h3 {
-  margin: 2rem 0 1rem;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  font-style: italic;
-  color: var(--muted);
-}
-
-.item { margin-bottom: 1.75rem; }
-.item:last-child { margin-bottom: 0; }
-
-.row {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1.5rem;
-}
-
-.name { font-weight: 600; }
-
-.date {
-  flex-shrink: 0;
-  color: var(--muted);
-  font-size: 0.875rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.detail { margin: 0.125rem 0 0; color: var(--muted); font-size: 0.9375rem; }
-.detail em { font-style: italic; }
-.detail strong { color: var(--ink); font-weight: 600; }
-
-.meta { margin: 0.25rem 0 0; font-size: 0.875rem; color: var(--muted); }
-.meta a { margin-right: 0.75rem; }
-
-/* ============================================================
-   PHOTOS
-   ============================================================ */
-.photos { margin-bottom: 0; }
-
-figure { margin: 0 0 2rem; }
-figure:last-child { margin-bottom: 0; }
-
-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 2px;
-}
-
-figcaption {
-  margin-top: 0.5rem;
-  color: var(--muted);
-  font-style: italic;
-  font-size: 0.875rem;
-}
-
-footer {
-  margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-  color: var(--muted);
-  font-size: 0.875rem;
-}
-
-@media (max-width: 36rem) {
-  body { padding-top: 3rem; font-size: 1rem; }
-  header { flex-direction: column-reverse; align-items: flex-start; gap: 1.5rem; }
-  .row { flex-direction: column; gap: 0; }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-  <div class="intro">
-    <h1>Atharv Jayprakash</h1>
-    <p class="bio">
-      I am a computational biologist and engineer. I studied Data Science and
-      Cell Biology &amp; Neuroscience at Rutgers, and have worked across microbial
-      evolution, public health, and climate policy. I am also interested in
-      early-stage companies at the intersection of AI and biology.
-    </p>
-    <p class="links">
-      <a href="mailto:atharv.jayprakash@rutgers.edu">Email</a>
-      <a href="https://scholar.google.com/citations?user=C6uKTbUAAAAJ&amp;hl=en">Scholar</a>
-      <a href="https://www.linkedin.com/in/atharv-jayprakash-88a9431ba/">LinkedIn</a>
-      <a href="https://github.com/aj872">GitHub</a>
-      <a href="https://x.com/atharvjay872">X</a>
-    </p>
-  </div>
-  <img class="portrait" src="atharv.jpg" alt="Atharv Jayprakash" width="900" height="900">
+<main class="paper" id="top">
+<header class="author">
+<h1>Atharv Jayprakash</h1>
+<p class="affiliation"><time datetime="2026-12-18">December 18, 2026</time></p>
+<p class="links"><a href="mailto:atharv.jayprakash@rutgers.edu">Email</a> &nbsp; <a href="https://scholar.google.com/citations?user=C6uKTbUAAAAJ&amp;hl=en">Google Scholar</a> &nbsp; <a href="https://github.com/aj872">GitHub</a> &nbsp; <a href="https://x.com/atharvjay872">X</a> &nbsp; <a href="https://www.linkedin.com/in/atharv-jayprakash-88a9431ba/">LinkedIn</a></p>
 </header>
+<section class="abstract" id="abstract">
+<h2>Abstract</h2>
+<p>I am interested in teaching machines to understand biology in the pursuit of abundant scientific advancement.</p>
+<p>I am currently a member of technical staff at a stealth biotech in San Francisco, where I work on reinforcement learning (RL) for AI-driven scientific discovery in the life sciences.</p>
+<p>Before this, I wrote at <a href="https://research.contrary.com/report/axiom">Contrary</a>, studied theoretical microbial evolution and biophysics at NASA Ames and Rutgers, and worked on existential risk policy with the APHA in Washington, D.C.</p>
+<p>The work I do is generally guided by loosely held strong beliefs, detailed below.</p>
+</section>
+<div class="belief-overview">
+<nav class="belief-contents" id="beliefs" aria-label="Loosely held strong beliefs">
+<h2>Loosely held strong beliefs</h2>
+<ol class="toc-level-one">
+<li><a href="#intelligence">Models need to interface with the natural world to advance the scientific frontier.</a>
+<ol class="toc-subsections">
+<li><a href="#benchmarks"><span>1.1</span><span>Benchmarks for AI capability in the life sciences</span></a></li>
+<li><a href="#context"><span>1.2</span><span>Humans are low-dimensional thinkers</span></a></li>
+</ol></li>
+<li><a href="#risk">People only care about existential risk when it can be measured.</a>
+<ol class="toc-subsections">
+<li><a href="#climate-policy"><span>2.1</span><span>Climate policy and human health</span></a></li>
+<li><a href="#exposure"><span>2.2</span><span>Measuring what people are exposed to</span></a></li>
+</ol></li>
+<li><a href="#games">Games and worlds are rich evaluators of capability.</a>
+<ol class="toc-subsections">
+<li><a href="#catan"><span>3.1</span><span>Catan</span></a></li>
+<li><a href="#worlds"><span>3.2</span><span>Worlds for agents</span></a></li>
+</ol></li>
+<li><a href="#evolution">Evolution is an elegant process that produces useful machines.</a>
+<ol class="toc-subsections">
+<li><a href="#ecology"><span>4.1</span><span>Microbes</span></a>
+<ol class="toc-subsections toc-subsubsections">
+<li><a href="#metabolic"><span>4.1.1</span><span>Metabolic interactions and evolution</span></a></li>
+<li><a href="#microgravity"><span>4.1.2</span><span>Microbial evolution in microgravity</span></a></li>
+<li><a href="#beagle-project"><span>4.1.3</span><span>Beagle</span></a></li>
+</ol>
+</li>
+</ol></li>
+<li><a href="#innovation">Technological innovation is the most effective lever for change.</a></li>
+</ol>
+<p class="project-shortcut">Alternatively, skip to <a href="#projects">other things</a> I’ve worked on.</p>
+</nav>
+<figure class="molart-figure">
+<div class="molart-viewer">
+<div class="molecule-stage" id="molecule-stage">
+<img id="molart-image" src="assets/molart/vangogh.png" width="780" height="804" alt="PDB 3CHY in Van Gogh style">
+<canvas id="molart-canvas" tabindex="0" aria-label="Interactive 3D protein" aria-describedby="molart-hint"></canvas>
+</div>
+<div class="molecule-controls">
+<select id="molart-style" aria-label="Protein rendering style">
+<option value="vangogh" selected>Van Gogh</option>
+<option value="ribbon">Scientific</option>
+<option value="klimt">Klimt</option>
+<option value="pollock">Pollock</option>
+<option value="mondrian">Mondrian</option>
+</select>
+<button id="molart-reset" type="button" title="Reset protein orientation" disabled>Reset view</button>
+</div>
+<p class="molart-hint" id="molart-hint" aria-live="polite">Loading 3D view…</p>
+</div>
+<figcaption><strong>Figure 1:</strong> PDB <a href="https://www.rcsb.org/structure/3CHY">3CHY</a>, rendered with <a href="https://martin-steinegger.github.io/molart/">MolArt</a> (<a href="assets/molart/LICENSE.txt">MIT</a>).</figcaption>
+</figure>
+</div>
+<div class="stories" id="stories">
+<section class="chapter belief-story" id="intelligence" data-story>
+<h2><span>1</span> Models need to interface with the natural world to advance the scientific frontier.</h2>
+<div class="bio-wrap">
+<figure class="flow-figure">
+<canvas class="loop-art" width="620" height="350" role="img" aria-label="Conceptual loop from AI hypothesis to biological experiment to measurement and feedback"></canvas>
+<figcaption><strong>Figure 2:</strong> Biology as a verifier. Models learn from the consequences of their actions in the physical world.</figcaption>
+</figure>
+<p>Some of the greatest scientific discoveries begin with a scientist's intuition about which experiment to run or what a perturbation will do. Maybe an enzymologist has studied thousands of reactions and can reason about an active site with an almost superhuman ability. Or a cell biologist who has grown thousands of organoids can look at a culture under a microscope and anticipate whether it will thrive. As Kahneman and Klein <a href="https://doi.org/10.1037/a0016755">argued</a>, reliable expert intuition develops through repeated feedback in environments with learnable regularities. For a scientist, that environment is biology itself. This intuition could not possibly be acquired just by reading textbooks or papers that summarize successful experiments.</p>
+</div>
+<p>Such intuition is rare in humans because it requires both a great mind and many shots on goal with biology. Models can hold and process far more information than we can, yet we often train them on the compressed representations of biology we invented for ourselves. I believe we should let models learn from experiments the way scientists do. Rather than rewarding models for agreeing with our understanding of biology, we should reward them for accurately predicting and producing biological outcomes. Biology itself should be the judge.</p>
+<h3 id="benchmarks"><span>1.1</span> Benchmarks for AI capability in the life sciences</h3>
+<p>In this spirit, I created <a href="https://intuition.bio/">BioIntuition Bench</a>, which has 50+ tasks where biology is the judge. Models are evaluated based on the biological outcomes they produce, rather than handcrafted rubric criteria. Figure 3 shows an example from an automated wet lab.</p>
+<figure class="bench-figure"><a href="assets/biointuition-results.webp" target="_blank" rel="noopener" class="bench-image"><img src="assets/biointuition-results.webp" width="1958" height="1398" alt="Human-directed robot achieves 7.67% confluency; Astra 6.1 achieves 1.44%; Gemini Argon 4 achieves 1.32%, with notes about differences in cell transfer and plate handling."></a><figcaption><strong>Figure 3:</strong> A BioIntuition Bench wet-lab example, comparing biological outcomes for human- and model-directed robots. Read the <a href="https://intuition.bio/blog">benchmark blog</a>.</figcaption></figure>
+<h3 id="context"><span>1.2</span> Humans are low-dimensional thinkers.</h3>
+<div class="split context-split phylo-split"><div>
+<p>We probably have the wrong representations of biology. Biology is an enormously high-dimensional field, but the limits of human communication and reasoning force us to compress it into a pathway diagram, a set of differential equations, or a few axes on a UMAP plot.</p>
+<p>In cognitive science, Nelson Cowan's work on <a href="https://pubmed.ncbi.nlm.nih.gov/11515286/">working memory</a> suggests that under conditions where we cannot group items into larger units, humans can generally hold about four chunks of information at once. That is not a literal limit on the dimensionality of thought, but it helps explain why abstractions are so useful.</p>
 
-<!-- ============================================================
-     RESEARCH
-     ============================================================ -->
-<section>
-  <h2>Research</h2>
+</div>
+<figure class="umap-figure phylo-figure">
+<div class="phylo-viewport"><iframe class="phylo-frame" src="https://www.philip-emmanuele.com/phylo-tuner/index.html" title="Interactive rotatable three-dimensional representation of Evo 2 bacterial species embeddings" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+<div class="phylo-hint">Drag to rotate · scroll or pinch to zoom</div>
+<figcaption><strong>Figure 4:</strong> 3D projection of Evo 2 bacterial species representations, colored by taxonomic class. Based on Goodfire's Finding the Tree of Life in <a href="https://www.goodfire.com/research/phylogeny-manifold">Evo 2</a>; interactive visualization by <a href="https://www.philip-emmanuele.com/blog/exploring-the-flat-tree-of-life/">Philip Emmanuele</a>. <a href="https://www.philip-emmanuele.com/phylo-tuner/index.html" target="_blank" rel="noopener">Open viewer</a>.</figcaption>
+</figure>
+</div>
+<p>Cell types are a good example. We classify inhibitory cortical neurons into groups such as PVALB, SST, and VIP interneurons. But even within these groups, neurons occupy a continuum of gene expression, morphology, and electrophysiology, with no clear <a href="https://www.nature.com/articles/s41586-020-2907-3">boundaries</a> between some neighboring types. This is a spectrum that is difficult to measure along any single axis. A cell type is a useful compression, but in compressing the biology into a label, we may lose information that matters.</p>
+<p>It is very likely there is a world of scientific insight in representations that humans cannot intuitively reason about. Models can process far more information than we can consciously juggle. That does not mean a model trained on DNA alone understands the entirety of biology, or that a large context guarantees good reasoning. It does mean there may be useful ways of thinking about biology that are quite unlike our own.</p>
+<p>The ultimate promise of AI for science, to me, is that we can create systems that develop a kind of high-dimensional scientific intuition through experience. Yet we often train and evaluate them on the very low-dimensional representations we invented for ourselves. Why not let them learn directly from experimental outcomes, as great scientists do?</p>
+<p>My journey into science was inspired by David Deutsch's The Beginning of <a href="https://www.beginningofinfinity.org/excerpt/">Infinity</a>, which argues that progress comes from the pursuit of good explanations, not merely from the ability to make predictions. I heard a similar sentiment in a talk by <a href="https://www.broadinstitute.org/bios/eric-s-lander">Eric Lander</a> of the Broad Institute. AI could be transformative for science, but human understanding would still matter. My undergraduate PI expressed a similar view.</p>
+<div class="split tao-split"><div>
+<p>Terence Tao seems to share this concern. In his <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=20">Math 2.0</a> talk, he considers an AI-generated cancer treatment that passes a clinical trial even though no human understands the mechanism. He worries that the AI may have exploited a weakness in the trial.</p>
+<p>We've been taught that science is about good explanations. But what if it isn't always about explanations that humans can understand? Suppose an AI discovers a drug that shrinks tumors, demonstrates meaningful clinical benefit in rigorous trials, and has well-characterized toxicity and ADME. If the evidence held up to independent scrutiny, would we reject it simply because its mechanism was beyond our understanding? I wouldn't.</p>
+</div>
+<figure class="tao-figure"><a href="assets/tao-math-2-slide-20.jpg" target="_blank" rel="noopener"><img class="tao-slide" src="assets/tao-math-2-slide-20.jpg" alt="Terence Tao's Math 2.0 slide 20, a thought experiment on alignment and understanding" width="716" height="543" loading="lazy"></a><figcaption><strong>Figure 5:</strong> Terence Tao, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=20" target="_blank" rel="noopener">Math 2.0</a>, slide 20 (October 2026).</figcaption></figure></div>
+<p>Rigorous empirical verification matters enormously. Where I disagree is with the idea that an explanation must be comprehensible to a human for a discovery to be valuable.</p>
+<p>Copernicus displaced Earth from the center of the cosmos. Darwin displaced humans from a privileged position in nature. AI may do something similar to our conception of human intelligence. Evolution <a href="https://doi.org/10.1111/j.1469-7580.2008.00868.x">equipped</a> our brains to recognize faces, navigate three-dimensional space, and learn language. It did not equip us to intuitively reason about the collisions of molecules in a cell or the simultaneous interactions of thousands of genes. It is extremely likely that there are explanations of nature that we will never intuitively understand. It is my belief that the limitations of the human mind should not define the frontiers of science.</p><p class="resource-links">[<a href="https://www.youtube.com/watch?v=yANot0ZsjvQ">Tao's conversation</a>]</p>
+<h4 class="related-heading">Related projects</h4>
+<ul class="project-list">
+<li><a href="https://github.com/aj872/microPLM">micro-plm</a>, a protein language model contained entirely in one file. Not SOTA :) but a small, readable example of how a model learns representations of biological sequences.</li>
+<li><a href="https://github.com/aj872">mechinterp-evo2</a>, exploring the representations learned by Evo 2.</li>
+<li><a href="https://intuition.bio/">intuition.bio</a>, a benchmark assessing AI models’ ability to see, do, and predict biology.</li>
+</ul>
 
-  <div class="item">
-    <div class="row">
-      <span class="name">Amino acid cross-feeding in <em>E. coli</em> globally and idiosyncratically alters mutant fitness</span>
-      <span class="date">2026</span>
-    </div>
-    <p class="detail"><strong>A. Jayprakash</strong>, D. G. Sant, T. L. Grudny, A. Dragan, B. D. Nguyen, M. Manhart.
-      <em>bioRxiv</em>
-    </p>
-    <p class="meta">
-      <a href="https://doi.org/10.64898/2026.05.27.727350">preprint</a>
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Computational approaches to investigate the relationship between periodontitis and cardiovascular diseases for precision medicine</span>
-      <span class="date">2024</span>
-    </div>
-    <p class="detail">
-      S. Duenas, Z. McGee, I. Mhatre, <strong>A. Jayprakash</strong>, et al.
-      <em>Human Genomics</em> 18, 116
-    </p>
-    <p class="meta">
-      <a href="https://doi.org/10.1186/s40246-024-00685-7">paper</a>
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">The impact of differential exposure measurement error on the PM<sub>2.5</sub> to preterm birth association</span>
-      <span class="date">In prep.</span>
-    </div>
-    <p class="detail">
-      V. Kumar, X. Wu, <strong>A. Jayprakash</strong>, M. A. Kioumourtzoglou.
-      <em>Simulation study, Columbia University</em>
-    </p>
-  </div>
-
-  <h3>Selected talks and posters</h3>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Gravity reshapes selection in cross-feeding microbial communities</span>
-      <span class="date">2026</span>
-    </div>
-    <p class="detail">Talk and poster, NASA New Jersey Space Grant Consortium Conference</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Estimating community severance in four major US cities</span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">Poster, ISES&ndash;ISEE Joint Annual Meeting, Atlanta</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Climate change stressors reduce fitness cost of antibiotic resilience</span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">Talk, Rutgers Microbiome Program Annual Retreat</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Does climate change promote antibiotic resilience?</span>
-      <span class="date">2024</span>
-    </div>
-    <p class="detail">Talk, CABM STARS Seminar &mdash; first undergraduate speaker selected in the series</p>
-  </div>
+</section>
+<section class="chapter belief-story" id="risk" data-story>
+<h2><span>2</span> People only care about existential risk when it can be measured.</h2>
+<p>I spent much of college thinking about existential risk, initially through climate action. I learned that getting people to take a risk seriously often starts with measuring it. Questions I thought about included: How large is the risk, who bears it, and can we tell if an intervention helped?</p>
+<h3 id="climate-policy"><span>2.1</span> Climate policy and human health</h3>
+<p>I worked in Washington, D.C. at <a href="https://www.apha.org/topics-and-issues/climate-health-and-equity/center" title="American Public Health Association’s Center for Climate, Health and Equity">APHA CCHE</a>, contributing to six climate and health policy briefs, including one presented at a congressional hearing. Looking back, policy is not the most effective lever for change, but it was good to learn this from first principles.</p>
+<h3 id="exposure"><span>2.2</span> Measuring what people are exposed to</h3>
+<p>At Columbia's MAK Lab, we studied what happens when we mismeasure exposure to fine particulate matter (PM<sub>2.5</sub>) in studies of preterm birth. Individual exposures are difficult to observe directly, so researchers often assign an ambient air pollution estimate to a ZIP code. But what if people at greatest risk change their behavior in response to air-quality alerts, and the measurement error is different for them? In our simulation study, the structure of that error could make a harmful association appear weaker, stronger, or even protective.</p>
+<figure class="research-figure exposure-figure">
+<div class="research-controls"><label for="exposure-scenario">Exposure error</label><select id="exposure-scenario"><option value="less">Less error in at-risk group</option><option value="same">Non-differential error</option><option value="more">More error in at-risk group</option><option value="less50">Less in at-risk + half of others</option><option value="more50">More in at-risk + half of others</option></select></div>
+<canvas id="exposure-plot" width="800" height="400" role="img" aria-label="Comparative estimated rate ratios across three systematic error experiments and random error levels, with true association and null reference lines"></canvas>
+<div class="research-controls exposure-level"><label for="exposure-level">Random error level</label><input id="exposure-level" type="range" min="0" max="2" step="1" value="1"><output id="exposure-level-value">1</output></div>
+<div class="exposure-results" id="exposure-results" aria-live="polite"></div>
+<figcaption><strong>Figure 6:</strong> Explorer of selected preliminary results from our simulation study (Tables A4–A6, harmful association). The three curves represent random-only, positive (+2.5 μg/m³), and negative (−2.5 μg/m³) systematic error experiments. RR is reconstructed from reported mean log-rate-ratio bias (true RR = 1.115); whiskers show transformed empirical 95% simulation intervals. These are draft simulation results, not clinical estimates.</figcaption>
+</figure>
+<div class="split smoke-split" id="wildfire-smoke">
+<div>
+<p>Measuring air quality is important because we cannot make sense of its effects on human health without knowing what people are exposed to. The problem is that ground-based sensor networks are sparse. We can use machine learning and atmospheric chemistry to better characterize the environment in places where measurements are unavailable.</p>
+<p>At the Rutgers <a href="https://xjin49.github.io/">Air Quality</a> Lab, as part of the Rutgers AI and Data Science Collaboratory, I worked with Xiaomeng Jin on estimating the amount of PM<sub>2.5</sub> attributable to wildfire smoke. We used an XGBoost model trained on satellite observations, ground monitors, meteorology, and atmospheric chemistry model outputs to produce daily county-level estimates for 2006–2023. Figure 7 shows the distribution of smoke from the Canadian wildfires on June 7, 2023.</p>
+</div>
+<figure class="smoke-figure">
+<div class="smoke-head"><span>June 7, 2023</span><span>Smoke PM<sub>2.5</sub> (μg/m³)</span></div>
+<div class="smoke-viewport">
+<img id="smoke-fallback" src="assets/smoke-pm25-2023-06-07.png" alt="County-level smoke PM2.5 map on June 7, 2023, showing high concentrations in the northeastern United States" width="1368" height="732" loading="lazy">
+<canvas id="smoke-map" width="1368" height="732" tabindex="0" role="img" aria-label="Interactive map of classified smoke PM2.5 estimates. Drag to pan after zooming; use plus and minus to zoom. Select a concentration range to highlight it."></canvas>
+<div class="smoke-zoom"><button id="smoke-plus" title="Zoom in" aria-label="Zoom in">+</button><button id="smoke-minus" title="Zoom out" aria-label="Zoom out">−</button><button id="smoke-reset" title="Reset view" aria-label="Reset view">↺</button></div>
+</div>
+<div class="smoke-legend" aria-label="Highlight smoke concentration range">
+<button type="button" data-smoke-class="1" aria-pressed="false"><span style="--smoke:#292d7a"></span>0–4.6</button>
+<button type="button" data-smoke-class="2" aria-pressed="false"><span style="--smoke:#712693"></span>4.6–8.3</button>
+<button type="button" data-smoke-class="3" aria-pressed="false"><span style="--smoke:#cc2b78"></span>8.3–15.4</button>
+<button type="button" data-smoke-class="4" aria-pressed="false"><span style="--smoke:#f68530"></span>15.4–22.9</button>
+<button type="button" data-smoke-class="5" aria-pressed="false"><span style="--smoke:#e3ea19"></span>22.9–200.7</button>
+<span class="smoke-missing"><span style="--smoke:#bfbdbb"></span>Missing</span>
+</div>
+<div class="smoke-opacity"><label for="smoke-opacity">Overlay opacity</label><input id="smoke-opacity" type="range" min="0" max="100" value="100"><output id="smoke-opacity-value">100%</output></div>
+<div id="smoke-detail" aria-live="polite">Select a range to isolate it; zoom and drag to explore.</div>
+<figcaption><strong>Figure 7:</strong> Estimated wildfire-attributable PM<sub>2.5</sub> on June 7, 2023. Jayprakash &amp; Jin (2025), using the methodology of <a href="https://doi.org/10.1021/acs.est.2c02934">Childs</a> et al. Colors represent concentration ranges.</figcaption>
+</figure>
+</div>
+<figure class="climate-photo">
+<img src="assets/greenland2.jpeg" alt="An aerial view of glaciated mountain ridges in Greenland" width="1600" height="900" loading="lazy">
+<figcaption><strong>Figure 8:</strong> Greenland from above, 2026. See your local glacier before it is too late.</figcaption></figure>
+</section>
+<section class="chapter belief-story" id="games" data-story>
+<h2><span>3</span> Games and worlds are rich evaluators of capability.</h2>
+<p>I like games as environments for measuring intelligence.</p>
+<h3 id="catan"><span>3.1</span> Catan</h3>
+<ul class="project-list">
+<li><a href="https://catan-clock-app.vercel.app/">Catan Clock</a> — a timer for over-the-board (OTB) Catan.</li>
+<li>CatanBench (four player with chat) – coming soon :)</li>
+</ul>
+<h3 id="worlds"><span>3.2</span> Worlds for agents</h3>
+<p>At the <a href="https://neo.com/">Neo</a> hackathon, I worked on <a href="https://github.com/ShreshthRajan/sisyphus">Sisyphus</a>, a project for infinitely generated 3D Gaussian splat worlds used as RL environments for robots.</p>
 </section>
 
-<!-- ============================================================
-     EXPERIENCE
-     ============================================================ -->
-<section>
-  <h2>Experience</h2>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Research Fellow, Contrary Capital</span>
-      <span class="date">2026 &ndash; present</span>
-    </div>
-    <p class="detail">
-      I research early-stage AI and life sciences companies and write about them.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Grants Program Associate, Nucleate</span>
-      <span class="date">2025 &ndash; present</span>
-    </div>
-    <p class="detail">
-      I evaluate and mentor undergraduate researchers in the life sciences and
-      manage a six-figure grant budget.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Researcher, NASA Ames Research Center</span>
-      <span class="date">2025 &ndash; 2026</span>
-    </div>
-    <p class="detail">
-      Space Biosciences Research Branch. I built spatial consumer-resource and PDE
-      models of microbial growth and metabolite exchange across gravitational regimes,
-      and ran wet-lab validation in <em>E. coli</em>. I learned how to represent dynamic biological systems with mathematics, and how to manage a multi-institution research collaboration.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Researcher, Quantitative Evolutionary Microbiology Lab</span>
-      <span class="date">2023 &ndash; 2026</span>
-    </div>
-    <p class="detail">Rutgers University. I analyzed mutant-fitness experiments in <em>E. coli</em> using
-      BarSeq and TnSeq to study how amino acid cross-feeding reshapes fitness landscapes. I learned experimental design for microbial evolution studies, and best practices for leading and managing data analysis across a multi-year project.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Fellow, Rutgers AI and Data Science Collaboratory</span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">Jin Lab. One of 15 fellows from 500+ applicants in the founding cohort. I developed
-      machine learning pipelines to improve spatiotemporal PM<sub>2.5</sub> estimates
-      attributed to wildfire smoke in the United States. I learned the importance of design choices in a machine learning pipeline, and how to manage high-throughput computing jobs.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Policy Intern, American Public Health Association</span>
-      <span class="date">2024 &ndash; 2025</span>
-    </div>
-    <p class="detail">Center for Climate Change and Health Equity. I contributed to six climate and health
-      policy briefs, one of which was presented at a congressional hearing. I learned hard lessons about shifting national priorities, and how to interface with federal government stakeholders.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Researcher, MAK Lab, Columbia University Irving Medical Center</span>
-      <span class="date">2023 &ndash; 2025</span>
-    </div>
-    <p class="detail">I built a novel index for estimating community severance in cities, tested PCPR &mdash;
-      a dimensionality reduction method out of the Columbia math department &mdash; and
-      reviewed code for papers estimating the health effects of air pollution in New York City.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Researcher, Ahmed Lab, Rutgers Institute for Health</span>
-      <span class="date">2022 &ndash; 2023</span>
-    </div>
-    <p class="detail">
-      I studied genomic links between cardiovascular and oral disease using GWAS,
-      polygenic risk scoring, and Mendelian randomization. I learned how to use university high-performance computing.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Software Engineering Intern, Commvault Systems</span>
-      <span class="date">2022</span>
-    </div>
-    <p class="detail">
-      I built Python tooling on the Datadog API to automate devlog extraction and analysis.
-    </p>
-  </div>
+<section class="chapter belief-story" id="evolution" data-story>
+<h2><span>4</span> Evolution is an elegant process that produces useful machines.</h2>
+<p>Evolution is the ultimate form of reinforcement learning. Through my research, I learned that evolution is a knob that can be controlled, and that there is a causal relationship between an environment and what emerges from it.</p>
+<h3 id="ecology"><span>4.1</span> Microbes</h3>
+<p>Microbes are extraordinary at making a living in nearly every <a href="https://www.nature.com/articles/s41579-021-00648-y">imaginable environment</a>. I spent much of college studying how the environment shapes microbial evolution. What happens when multiple microbes share an environment? What happens when that environment changes, as it does with climate change, or even when we bring microbes beyond our planet?</p>
+<h4 id="metabolic"><span>4.1.1</span> Metabolic interactions and evolution</h4>
+<p>In the Manhart Lab at Rutgers, I used genome-wide mutant-fitness experiments and sequencing to study how amino-acid cross-feeding in E. coli reshapes the fitness effects of mutations. Mutant fitness is contingent on the ecological context in which a mutation occurs. Our work is available as a <a href="https://doi.org/10.64898/2026.05.27.727350">bioRxiv preprint</a> [1].</p>
+<figure class="research-figure crossfeeding-figure">
+<div class="research-controls sim-toolbar"><span>t = <output id="cross-time">0.0</output></span><button type="button" id="cross-pause">Pause</button><button type="button" id="cross-reset">Reset</button></div>
+<div class="cross-maps">
+<div><div class="map-label">Cell density</div><canvas id="cross-cells" width="320" height="320" role="img" aria-label="Two-dimensional evolving spatial cell densities for two cross-feeding microbial populations"></canvas></div>
+<div><div class="map-label">Metabolite concentration</div><canvas id="cross-metabolites" width="320" height="320" role="img" aria-label="Two-dimensional spatial concentration of the metabolites released by each population"></canvas></div>
+</div>
+<div class="cross-legend"><span><i class="swatch-a"></i> A / metabolite from A</span><span><i class="swatch-b"></i> B / metabolite from B</span></div>
+<div class="research-controls"><label for="cross-diffusion">Metabolite diffusion</label><input type="range" id="cross-diffusion" min="0.15" max="1.8" value="0.85" step="0.05"><output id="cross-diffusion-val">0.85</output></div>
+<div class="research-controls"><label for="cross-release">Metabolite release</label><input type="range" id="cross-release" min="0" max="1.2" value="0.7" step=".05"><output id="cross-release-val">0.70</output></div>
+<canvas id="cross-totals" width="800" height="210" role="img" aria-label="Time series of spatially averaged biomass for both microbial populations"></canvas>
+<figcaption><strong>Figure 9:</strong> Illustrative two-dimensional reaction–diffusion model of obligate cross-feeding. Each population grows on the other population's released metabolite. No-flux boundaries; dimensionless parameters; numerical simulation, not fitted to our experimental or thesis data. Adjust exchange and diffusion to see the distributions change.</figcaption>
+</figure>
+<h4 id="microgravity"><span>4.1.2</span> Microbial evolution in microgravity</h4>
+<p>With NASA Ames, I developed spatial consumer–resource models of cross-feeding microbial communities across gravitational regimes. The question was whether changing the physical transport of cells and metabolites changes the ecology and evolution we observe.</p>
+<div class="split gravity-split">
+<div>
+<p>One way to represent spatial dynamics is through reaction–advection–diffusion equations:</p>
+<div class="equation" aria-label="Partial derivative of c with respect to t equals D times second derivative of c with respect to z minus v times partial derivative of c with respect to z plus R of c">
+<span class="frac"><span>∂c</span><span>∂t</span></span> = D <span class="frac"><span>∂²c</span><span>∂z²</span></span> − v <span class="frac"><span>∂c</span><span>∂z</span></span> + R(c)<span class="eqnumber">(1)</span>
+</div>
+<p>The surprising result was that gravitational settling alone was too slow relative to growth to meaningfully reshape evolution under the modeled Earth-gravity conditions. I presented this work at the 2026 NASA NJ Space Grant Consortium conference.</p><p class="resource-links">[<a href="assets/honors-thesis-2026.pdf" target="_blank" rel="noopener">Honors thesis</a> (PDF)]</p>
+</div>
+<figure class="gravity">
+<div class="figure-tools"><span>Dimensionless toy model</span><div><button id="pause" aria-pressed="false">Pause</button> <button id="reset">Reset</button></div></div>
+<canvas id="gravity" width="620" height="410" role="img" aria-label="Animated comparison of one-dimensional diffusion and downward settling with two different populations"></canvas>
+<figcaption><strong>Figure 10:</strong> Illustrative no-flux advection–diffusion. Two populations accumulate at the lower boundary under gravity; nutrient exchange is omitted.</figcaption>
+</figure>
+</div>
+<h4 id="beagle-project"><span>4.1.3</span> Beagle</h4>
+<div class="split beagle-split">
+<div><p>I built <a href="https://aj872.github.io/beagle-network-viewer/network_viewer.html">Beagle</a>, a network viewer for exploring correlations between genome-wide microbial fitness experiments.</p><p>Experiments are nodes, and their correlations are edges. Here is a small view of the viewer's actual public fitness-network data. Change the correlation cutoff to explore the network.</p><p class="resource-links">[<a href="https://aj872.github.io/beagle-network-viewer/network_viewer.html">Live viewer</a>] [<a href="https://github.com/aj872/beagle-network-viewer">Source</a>]</p></div>
+<figure class="beagle-figure">
+<div class="beagle-label">Azospirillum brasilense Sp245</div>
+<canvas id="beagle" width="620" height="430" role="img" aria-label="Network of microbial fitness experiments based on actual Beagle project correlations"></canvas>
+<div id="beagle-hover" aria-live="polite">Point at a node to identify its experiment.</div>
+<div class="beagle-controls"><label for="cutoff">ρ ≥ <output id="cutoff-label">0.70</output></label><input type="range" id="cutoff" min="0.50" max="0.88" step="0.01" value="0.70"><span id="edge-count"></span></div>
+<figcaption><strong>Figure 11:</strong> Directly from the Beagle repository. Node colors distinguish experimental categories; edges represent fitness-profile correlation.</figcaption>
+</figure>
+</div>
 </section>
-
-<!-- ============================================================
-     PROJECTS — add your unlisted ones here in the same shape.
-     ============================================================ -->
-<section>
-  <h2>Projects</h2>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://aj872.github.io/beagle-network-viewer/network_viewer.html">Beagle</a></span>
-      <span class="date">2026</span>
-    </div>
-    <p class="detail">A network visualizer for microbial fitness data.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://github.com/aj872/microPLM">micro-plm</a></span>
-      <span class="date">2026</span>
-    </div>
-    <p class="detail">
-      A self-contained protein language model in the spirit of Karpathy&rsquo;s nanoGPT,
-      small enough to read end to end.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://github.com/aj872/oracle-cli">oracle-cli</a></span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">
-      A command line interface for real-time prediction market data, with arbitrage screening.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://github.com/ShreshthRajan/sisyphus">Sisyphus</a></span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">
-      Physics-integrated world models for robot reinforcement learning environments.
-      Built at the <a href="https://neo.com/">Neo</a> hackathon.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://www.sundai.club/projects/ec08876c-6122-4308-a21c-e004415b210e">Rocky</a></span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">
-      An LLM connector for Discord communities that reads member profiles and conversations
-      and introduces people whose work overlaps. Most upvoted project at MIT Sundai.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">AutoCRISPR</span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">
-      An agent pipeline that autonomously generates and validates CRISPR editing
-      protocols. First place, Soma Capital AI Hackathon.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Verdant</span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">
-      Predicts Scope 3 emissions for healthcare supply chain products. Winner,
-      Cornell Tech Health in Climate Hackathon.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://catan-clock-app.vercel.app/">catan-clock-app</a></span>
-      <span class="date">2025</span>
-    </div>
-    <p class="detail">A timer for over-the-board Catan games. Supports up to six players.</p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://cran.r-project.org/web/packages/pcpr/index.html">PCPR</a></span>
-      <span class="date">2024</span>
-    </div>
-    <p class="detail">
-      Contributor to a principal component pursuit package on CRAN for recovering
-      latent signal from noisy, high-dimensional data. 2,700+ downloads.
-    </p>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Sounds of Sustainability</span>
-      <span class="date">2021</span>
-    </div>
-    <p class="detail">
-      A web app that rewards users for building a sustainable wardrobe.
-      Best Sustainability Hack, PennApps XXII.
-    </p>
-  </div>
+<section class="chapter belief-story" id="innovation" data-story>
+<h2><span>5</span> Technological innovation is the most effective lever for change.</h2>
+<p>In my time in climate policy, I saw firsthand how difficult it can be to make the change you wish to see in the world through policy alone. Policy can help, but I suspect the most effective lever is often technological innovation: making something possible that was not possible before.</p>
+<p>More writing on this soon.</p>
 </section>
-
-<!-- ============================================================
-     AWARDS
-     ============================================================ -->
-<section>
-  <h2>Awards</h2>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Paul Robeson Centennial Scholar, Rutgers University</span>
-      <span class="date">2026</span>
-    </div>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="https://cabm.rutgers.edu/news/congratulations-atharv-jayprakash-receiving-2025-2026-academic-year-internship-nj-space-grant">NASA New Jersey Space Grant Consortium Research Award</a></span>
-      <span class="date">2025</span>
-    </div>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">SAS Excellence Award, Rutgers School of Arts and Sciences</span>
-      <span class="date">2025</span>
-    </div>
-  </div>
-
-  <div class="item">
-    <div class="row">
-      <span class="name">Emerging Leaders Fellow, Physicians for Social Responsibility</span>
-      <span class="date">2024 &ndash; 2025</span>
-    </div>
-  </div>
+</div>
+<section class="chapter" id="writing">
+<h2>Writing</h2>
+<div class="writing-entry"><div><a href="https://intuition.bio/blog"><strong>BioIntuition Bench</strong></a><p>Measuring frontier AI's intuition for biology through seeing, doing, and predicting.</p></div><span>Dec. 2026</span></div>
+<div class="writing-entry"><div><strong><a href="https://research.contrary.com/report/axiom">Axiom</a> — Contrary Research</strong><p>A deep dive on AI, human-cell data, and the problem of predicting drug-induced toxicity.</p></div><span>Sep. 2026</span></div>
 </section>
-
-<!-- ============================================================
-     WRITING — uncomment when you have your first post.
-     ============================================================
-<section>
-  <h2>Writing</h2>
-  <div class="item">
-    <div class="row">
-      <span class="name"><a href="/posts/first-post.html">Title of the post</a></span>
-      <span class="date">Jul 2026</span>
-    </div>
-  </div>
+<section class="chapter" id="projects"><h2>Other projects</h2>
+<ul class="project-list">
+<li><strong><a href="https://openprism-alpha.vercel.app/#">OpenPrism</a></strong> — an open-source, AI-native LaTeX editor. (Bring your own tokens!) [<a href="https://github.com/aj872/OpenPrism">Source</a>]</li>
+<li><strong><a href="https://github.com/aj872/microPLM">micro-plm</a></strong> — a protein language model small enough to read end to end, inspired by nanoGPT.</li>
+<li><strong><a href="https://github.com/ShreshthRajan/sisyphus">Sisyphus</a></strong> — infinitely generated 3D Gaussian splat worlds used as RL environments for robots, created for the <a href="https://neo.com/">Neo</a> hackathon.</li>
+<li><strong><a href="https://catan-clock-app.vercel.app/">Catan Clock</a></strong> — a timer for over-the-board (OTB) Catan.</li>
+<li><strong><a href="https://github.com/aj872/oracle-cli">oracle-cli</a></strong> — a command line interface for real-time prediction market data.</li>
+<li><strong><a href="https://www.sundai.club/projects/ec08876c-6122-4308-a21c-e004415b210e">Rocky</a></strong> <span class="project-year">2025</span> — An LLM connector for Discord communities that reads member profiles and conversations and introduces people whose work overlaps. Most upvoted project at MIT Sundai at the time of launch.</li>
+<li><strong><a href="https://github.com/aj872/auto-crispy">AutoCRISPR</a></strong> <span class="project-year">2025</span> — An agent pipeline that autonomously generates and validates CRISPR editing protocols. First place, Soma Capital AI Hackathon.</li>
+<li><strong>Verdant</strong> <span class="project-year">2025</span> — Predicts Scope 3 emissions for healthcare supply chain products. Winner, Cornell Tech Health in Climate Hackathon.</li>
+<li><strong><a href="https://cran.r-project.org/web/packages/pcpr/index.html">PCPR</a></strong> <span class="project-year">2024</span> — Contributor to a principal component pursuit package on CRAN for recovering latent signal from noisy, high-dimensional data. 2,700+ downloads.</li>
+<li><strong>Sounds of Sustainability</strong> <span class="project-year">2021</span> — A web app that rewards users for building a sustainable wardrobe. Best Sustainability Hack, PennApps XXII.</li>
+</ul>
 </section>
--->
-
-<section class="photos">
-  <figure>
-    <img src="iceland-mountain.jpg" alt="A cliff face above a treeline in Iceland"
-         width="2468" height="1536" loading="lazy">
-    <figcaption>Iceland in 2026</figcaption>
-  </figure>
-
-  <figure>
-    <img src="iceland-waterfall.jpg" alt="A waterfall falling from a green clifftop in Iceland"
-         width="2730" height="1536" loading="lazy">
-  </figure>
-
-  <figure>
-    <img src="greenland1.jpeg" alt="An aerial view of a glacier and snow-covered peaks in Greenland"
-         width="2048" height="1536" loading="lazy">
-    <figcaption>Greenland, from above. See your local glacier before it is too late!</figcaption>
-  </figure>
-
-  <figure>
-    <img src="greenland2.jpeg" alt="An aerial view of glaciated mountains in Greenland"
-         width="2732" height="1536" loading="lazy">
-  </figure>
+<section class="chapter" id="publications">
+<h2>Selected publications and presentations</h2>
+<ol class="references">
+<li>Amino acid cross-feeding in E. coli globally and idiosyncratically alters mutant fitness. [<a href="https://doi.org/10.64898/2026.05.27.727350">Preprint</a>] bioRxiv (2026).</li>
+<li>Computational approaches to investigate the relationship between periodontitis and cardiovascular diseases for precision medicine. [<a href="https://doi.org/10.1186/s40246-024-00685-7">Paper</a>] Human Genomics 18, 116 (2024).</li>
+<li>Investigating the Effect of Gravity on Mutant Selection in Cross-Feeding Microbial Communities via Spatially-Explicit PDE Models. [<a href="assets/honors-thesis-2026.pdf" target="_blank" rel="noopener">Thesis PDF</a>] Rutgers University honors thesis (2026; defense copy).</li>
+<li>The impact of differential exposure measurement error on the PM<sub>2.5</sub>–preterm birth association: A simulation study. Columbia University (in preparation).</li>
+<li><strong>Gravity reshapes selection in cross-feeding microbial communities.</strong> NASA New Jersey Space Grant Consortium conference, oral and poster presentation (2026).</li>
+</ol>
 </section>
-
-<footer>
-  Last updated July 2026.
-</footer>
-
+<details class="appendix"><summary>Appendix: Other things</summary><div class="appendix-content"><h3>Education and affiliations</h3><p>Studied Cell Biology &amp; Neuroscience and Data Science at Rutgers. Research and projects at Rutgers, NASA Ames, Columbia, APHA and Commvault. Previously a Research Fellow at Contrary and grants program work at Nucleate.</p><h3>Honors</h3><p>Paul Robeson Centennial Scholar; NASA NJ Space Grant Research Award; SAS Excellence Award; Emerging Leaders Fellow, Physicians for Social Responsibility.</p></div></details>
+<footer><img src="assets/atharv.jpg" width="58" height="58" alt="Atharv Jayprakash"><div>Atharv Jayprakash<br><a href="#top">To top</a> · <a href="archive.html">Original website</a></div><span>December 18, 2026</span></footer>
+</main>
+<script src="script.js"></script>
+<script src="research-figures.js" defer></script>
+<script src="smoke-map.js" defer></script>
+<script type="module" src="assets/molart/runtime/interactive.js"></script>
 </body>
 </html>
